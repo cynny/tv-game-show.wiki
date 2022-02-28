@@ -21,3 +21,6 @@ Quick tips for getting started.
 
 - then continue working on building your code for your component. 
 
+- take small steps and I would keep checking the browser results to make sure nothing funky happens. If you check periodically you can identify any potential errors early and resolve it.
+
+- if you encounter errors and not sure stop and ask teammates don't keep going it might make issues more complex to resolve. 
