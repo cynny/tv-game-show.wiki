@@ -7,7 +7,7 @@ Quick tips for getting started.
 
 - create a new branch (name it whatever component you are working on) based off the MASTER branch.
 
-- make sure you save all edits under the new branch you created.
+- make sure you save all edits under the new branch you created. don't save changes under MASTER branch and don't merge your branch changes to MASTER branch either until the very end after we review and it looks good!!
 
 - run  [ npm install ] to make sure all the latest are downloaded to your laptop before continuing.
 
